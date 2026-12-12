@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat&logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-2ea44f?style=flat)
-![Tests](https://img.shields.io/badge/tests-offline_unittest-blue?style=flat)
+[![tests](https://github.com/kalaesis-dev/smb-lead-scoring/actions/workflows/tests.yml/badge.svg)](https://github.com/kalaesis-dev/smb-lead-scoring/actions/workflows/tests.yml)
 
 > Find the small businesses that need a website most, and call them first.
 
